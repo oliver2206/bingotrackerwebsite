@@ -1,0 +1,6 @@
+{
+  "name": "Bingo Card Checker",
+  "description": "Interactive 1-75 Bingo caller flashboard with automatic card daubing and real-time winner detection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
